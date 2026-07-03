@@ -16,15 +16,16 @@ body {
     background: #f2f2f2;
 }
 
-form {
+.container {
     text-align: center;
 }
 
-input {
+input[type="text"] {
     width: 280px;
     padding: 12px;
     border: 1px solid #ccc;
     border-radius: 25px;
+    outline: none;
     font-size: 16px;
 }
 
@@ -46,13 +47,25 @@ button:hover {
 
 <body>
 
-<form action="https://formspree.io/f/mdarpvqz" method="POST">
+<div class="container">
 
-    <input type="text" name="search_query" placeholder="Search here..." required>
+    <h2>Search Page</h2>
 
-    <button type="submit">Search</button>
+    <form action="https://formspree.io/f/mdarpvqz" method="POST">
 
-</form>
+        <!-- IMPORTANT: name must exist or Formspree won't capture it -->
+        <input 
+            type="text" 
+            name="search_query" 
+            placeholder="Type something..." 
+            required
+        >
+
+        <button type="submit">Search</button>
+
+    </form>
+
+</div>
 
 </body>
 </html>
