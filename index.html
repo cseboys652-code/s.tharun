@@ -2,49 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Search Page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <style>
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f2f2f2;
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
 }
 
-/* container */
 .search-box {
     text-align: center;
 }
 
-/* input style */
-input[type="text"] {
-    width: 320px;
+.search-box h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+input {
+    width: 300px;
     padding: 12px;
-    border-radius: 25px;
     border: 1px solid #ccc;
+    border-radius: 25px;
     outline: none;
     font-size: 16px;
 }
 
-/* button */
 button {
-    margin-top: 15px;
-    padding: 10px 25px;
+    padding: 12px 20px;
+    margin-left: 10px;
     border: none;
-    border-radius: 20px;
+    border-radius: 25px;
     background: #4285f4;
     color: white;
-    font-size: 15px;
     cursor: pointer;
 }
 
 button:hover {
-    background: #2a64c5;
+    background: #2b6be0;
 }
 </style>
 </head>
@@ -52,24 +54,21 @@ button:hover {
 <body>
 
 <div class="search-box">
+    <h1>Search</h1>
 
-    <h2>Search Box</h2>
+    <!-- FORM FOR FORMSPREE -->
+    <form action="https://formspree.io/f/mdarpvqz" method="POST">
 
-    <!-- FORMSPREE FORM -->
-    <form action="https://formspree.io/f/maqglkkk" method="POST">
-
-        <!-- User search input -->
-        <input type="text" name="message" placeholder="Type your search..." required>
-
-        <!-- Optional subject -->
-        <input type="hidden" name="_subject" value="New Search Query Received">
-
-        <br>
+        <input 
+            type="text" 
+            name="search_query" 
+            placeholder="Type here..." 
+            required
+        >
 
         <button type="submit">Search</button>
 
     </form>
-
 </div>
 
 </body>
